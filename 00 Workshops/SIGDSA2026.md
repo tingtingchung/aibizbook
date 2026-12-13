@@ -13,6 +13,8 @@ Participants are welcome to use these tools:
 - [AI functions in Google Sheets](https://docs.google.com/spreadsheets/d/135imETGRjCaRL2Dc1HSoM_-X4P16GtyXKdOn0qTrfXc/edit?gid=1077991693#gid=1077991693) helps you compute neural network values.  
 - [Attention in Excel](https://docs.google.com/spreadsheets/d/1fovf2ednHXxvo0fmVwa-LmVLK_4OI840/edit?gid=1531710110#gid=1531710110) helps you compute the context vector for the word "her" in "Julie asked Beth to see her".  
 
-[random forest teaching materials](https://github.com/tingtingchung/randomforest)  
+[random forest teaching materials](https://github.com/tingtingchung/randomforest) are not included in the AI for Business textbook but it's my favorite topic with chocolate trees and a Random Forest song!    
+
+[Agentic Tools for Business Analytics](https://github.com/tingtingchung/atba) was a 7-week intro to Python course I taught in the MBA program. Students learned Python on paper worksheets and they were able to build LLM agents and agentic tools for their final projects!  We wrote an ebook on agentic tools for business together and presented the work at SIGDSA 2026 as a teaching track paper!  
 
 Additional resources (colabs, worksheets, slides, interactive tools, etc) for the textbook are available on the [aibizbook github repo](https://github.com/tingtingchung/aibizbook).
