@@ -15,6 +15,6 @@ Participants are welcome to use these tools:
 
 [random forest teaching materials](https://github.com/tingtingchung/randomforest) are not included in the AI for Business textbook but it's my favorite topic with chocolate trees and a Random Forest song!    
 
-[Agentic Tools for Business Analytics](https://github.com/tingtingchung/atba) was a 7-week intro to Python course I taught in the MBA program. Students learned Python on paper worksheets and they were able to build LLM agents and agentic tools for their final projects!  We wrote an ebook on agentic tools for business together and presented the work at SIGDSA 2026 as a teaching track paper!  
+[Agentic Tools for Business Analytics](https://github.com/tingtingchung/atba) was a 7-week intro to Python course I taught in the MBA program. Students learned Python on paper worksheets and they were able to build LLM agents and agentic tools for their final projects!  We wrote an ebook on agentic tools for business together and presented the work at SIGDSA 2026 as a teaching track paper! On the repo, you can find paper worksheets and slides I used to teach Python coding by hand!  
 
 Additional resources (colabs, worksheets, slides, interactive tools, etc) for the textbook are available on the [aibizbook github repo](https://github.com/tingtingchung/aibizbook).
