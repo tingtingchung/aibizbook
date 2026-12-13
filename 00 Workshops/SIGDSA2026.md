@@ -4,10 +4,13 @@ SIGDSA 2026
 [colab demo: building LLM agents](https://colab.research.google.com/drive/1SV9K2j48De5304lSoUs1MITaiEjFXvag)  
 
 [GrantCentralStation](https://docs.google.com/presentation/d/1HWhEBh_OfYbjEaKj09LZ7kEOuPf4rQZ2/edit?usp=sharing&ouid=105233460797326779164&rtpof=true&sd=true)  
-
 [LLM worksheet](https://drive.google.com/file/d/1Xpj61pUCmbV1BHWhasaPLC3M1ZZsfEJ_/view?usp=drive_link)
 - The solution file is available [here](https://drive.google.com/file/d/12bbFzR_Z2qPXrTUQcFGpjPSLqapOCW_M/view?usp=drive_link).
 
 Participants are welcome to use these tools:  
 - [AI functions in Google Sheets](https://docs.google.com/spreadsheets/d/135imETGRjCaRL2Dc1HSoM_-X4P16GtyXKdOn0qTrfXc/edit?gid=1077991693#gid=1077991693) helps you compute neural network values.  
 - [Attention in Excel](https://docs.google.com/spreadsheets/d/1fovf2ednHXxvo0fmVwa-LmVLK_4OI840/edit?gid=1531710110#gid=1531710110) helps you compute the context vector for the word "her" in "Julie asked Beth to see her".  
+
+[random forest teaching materials](https://github.com/tingtingchung/randomforest)  
+
+Additional resources (colabs, worksheets, slides, interactive tools, etc) for the textbook are available on the [aibizbook github repo](https://github.com/tingtingchung/aibizbook).
