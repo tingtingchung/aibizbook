@@ -3,7 +3,9 @@ SIGDSA 2026
 
 [colab demo: building LLM agents](https://colab.research.google.com/drive/1SV9K2j48De5304lSoUs1MITaiEjFXvag)  
 
-[GrantCentralStation](https://docs.google.com/presentation/d/1HWhEBh_OfYbjEaKj09LZ7kEOuPf4rQZ2/edit?usp=sharing&ouid=105233460797326779164&rtpof=true&sd=true)  
+
+[MSBA student project: GrantCentralStation](https://docs.google.com/presentation/d/1HWhEBh_OfYbjEaKj09LZ7kEOuPf4rQZ2/edit?usp=sharing&ouid=105233460797326779164&rtpof=true&sd=true)  
+
 [LLM worksheet](https://drive.google.com/file/d/1Xpj61pUCmbV1BHWhasaPLC3M1ZZsfEJ_/view?usp=drive_link)
 - The solution file is available [here](https://drive.google.com/file/d/12bbFzR_Z2qPXrTUQcFGpjPSLqapOCW_M/view?usp=drive_link).
 
