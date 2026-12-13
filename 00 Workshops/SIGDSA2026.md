@@ -1,5 +1,5 @@
 SIGDSA 2026  
-[slidedeck](https://www.dropbox.com/scl/fi/1fjd0ul5prmunwxr6ndbf/AI-in-Business-Book-Workshop.pptx?rlkey=zaew58znfyry41kybc0y9zzxk&dl=0)  
+[workshop slidedeck](https://www.dropbox.com/scl/fi/1fjd0ul5prmunwxr6ndbf/AI-in-Business-Book-Workshop.pptx?rlkey=zaew58znfyry41kybc0y9zzxk&dl=0)  
 
 [colab demo: building LLM agents](https://colab.research.google.com/drive/1SV9K2j48De5304lSoUs1MITaiEjFXvag)  
 
